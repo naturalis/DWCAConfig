@@ -8,7 +8,7 @@
                     <condition>
                         <field>collectionType</field>
                         <operator>EQUALS</operator>
-                        <value>Protista</value>
+                        <value>Protozoa</value>
                     </condition>
                 </conditions>
             </query-spec>
@@ -221,7 +221,7 @@
                     <condition>
                         <field>collectionType</field>
                         <operator>EQUALS</operator>
-                        <value>Protista</value>
+                        <value>Protozoa</value>
                     </condition>
                     <condition>
                         <field>associatedSpecimenReference</field>
